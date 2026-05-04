@@ -1,10 +1,12 @@
-Traffic Light Controller - ASIC Design Flow
+# 🚦 Traffic Light Controller
 
-Overview
+ASIC Design Flow (RTL-to-GDSII)
 
+
+## 📖 Overview
 This project demonstrates a full RTL-to-GDSII implementation pipeline for a 6-state Traffic Light Controller. The design was authored in Verilog and taken through logic synthesis and physical design using industry-standard Cadence EDA tools.
 
-Design Specifications
+## 🛠️ Design Specifications
 Hardware Description Language: Verilog
 
 Logic Synthesis: Cadence Genus
@@ -13,18 +15,19 @@ Physical Design (P&R): Cadence Innovus
 
 Architecture: 6-state Finite State Machine (FSM) controlling Main and Secondary roads based on specific timing parameters.
 
-Logic Synthesis (Cadence Genus)
-The Verilog RTL was synthesized using Cadence Genus.
+## 📊 Logic Synthesis (Cadence Genus)
+The Verilog RTL was synthesized using Cadence Genus to map behavioral logic into technology-specific standard cells.
 
-Total Instances: 148 cells
+<img width="615" height="394" alt="image" src="https://github.com/user-attachments/assets/d87e4025-db66-4de8-8b83-018e40573de7" />
 
-Total Area: 846.214 um²
+## ⚡ Physical Design (Cadence Innovus)
+Following synthesis, the netlist was imported into Cadence Innovus for the physical design flow. This encompassed floorplanning, placement, Clock Tree Synthesis (CTS), routing, and timing closure.
 
-Total Power: ~381.9 uW (Switching) / ~325.9 uW (Internal)
+Clock Tree Synthesis (CTS): Successfully implemented to minimize clock skew and optimize insertion delay.
 
-Physical Design (Cadence Innovus)
-Following synthesis, the netlist was imported into Cadence Innovus for the physical design flow, encompassing floorplanning, placement, Clock Tree Synthesis (CTS), routing, and timing closure.
+Routing: Completed standard cell and net routing with verified timing analysis.
 
-Clock Tree Synthesis: Successfully implemented to minimize skew and insertion delay.
+## Clock Tree Synthesis & Routed Layout
+Successfully implemented to minimize skew and insertion delay.
 
 Routing: Completed standard cell and net routing with verified timing analysis.
